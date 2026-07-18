@@ -1,20 +1,21 @@
 # 📚 StudyMate AI
 
-An AI-powered study assistant that helps students summarize PDFs, generate smart notes, create quizzes, and chat with study materials using AI.
+An AI-powered Study Assistant built with **Python**, **Streamlit**, and **Groq LLaMA 3.3**.
+
+StudyMate AI helps students learn faster by generating summaries, notes, quizzes, and answering questions from uploaded PDF documents.
 
 ---
 
 ## 🚀 Features
 
-- 📄 Upload PDF documents
-- 📚 AI-powered Summary Generator
+- 📄 Upload PDF Files
+- 📚 AI Generated Summary
 - 📝 Smart Study Notes
-- ❓ Quiz Generator (MCQs)
+- ❓ Automatic Quiz Generation
 - 💬 Chat with your PDF
-- 📥 Download as TXT
-- 📘 Download as PDF
-- 📝 Download as DOCX
-- ⚡ Fast & Simple Interface
+- 📥 Download Summary as TXT, PDF & DOCX
+- ⚡ Fast AI Responses using Groq API
+- 🎨 Clean and Simple UI
 
 ---
 
@@ -22,17 +23,18 @@ An AI-powered study assistant that helps students summarize PDFs, generate smart
 
 - Python
 - Streamlit
-- Groq API (Llama 3.3 70B)
+- Groq API
+- LLaMA 3.3 70B Versatile
 - PyPDF
 - ReportLab
 - Python-Docx
-- Python-dotenv
+- Dotenv
 
 ---
 
 ## 📂 Project Structure
 
-```text
+```
 StudyMate-AI/
 │
 ├── app.py
@@ -40,38 +42,41 @@ StudyMate-AI/
 ├── file_service.py
 ├── requirements.txt
 ├── .gitignore
-└── .env (Not uploaded)
+├── README.md
+└── Screen Shots/
+    ├── Home.png
+    ├── Upload PDF.png
+    ├── Summary.png
+    └── Chat.png
 ```
 
 ---
 
 ## ⚙️ Installation
 
-Clone the repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/adityathakur21221816-svg/StudyMate-AI.git
 ```
 
-Move into the project directory
-
 ```bash
 cd StudyMate-AI
 ```
 
-Install dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Create a `.env` file
+### Create .env File
 
-```env
+```
 GROQ_API_KEY=your_api_key_here
 ```
 
-Run the application
+### Run Project
 
 ```bash
 streamlit run app.py
@@ -79,53 +84,61 @@ streamlit run app.py
 
 ---
 
-## 🎯 How to Use
-
-1. Upload a PDF.
-2. Generate an AI Summary.
-3. Create Smart Notes.
-4. Generate Quiz Questions.
-5. Chat with your PDF.
-6. Download the generated content.
-
----
-
 ## 📸 Screenshots
 
-> Screenshots will be added soon.
+### 🏠 Home
+
+![Home](Screen%20Shots/Home.png)
+
+### 📄 Upload PDF
+
+![Upload PDF](Screen%20Shots/Upload%20PDF.png)
+
+### 📚 AI Summary
+
+![Summary](Screen%20Shots/Summary.png)
+
+### 💬 AI Chat
+
+![Chat](Screen%20Shots/Chat.png)
 
 ---
 
-## 🔮 Future Improvements
+## 📦 Requirements
 
-- User Authentication
-- Multiple PDF Support
-- Flashcards
-- Dark Mode
-- Chat History
-- RAG Integration
-- Vector Database
-- OCR Support
-- AI Memory
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome.
-
-Feel free to fork the repository and submit a pull request.
+```
+streamlit
+groq
+pypdf
+python-docx
+python-dotenv
+reportlab
+```
 
 ---
 
-## 👨‍💻 Author
+## 🎯 Future Improvements
+
+- 🌙 Dark Mode
+- 🌍 Multi-language Support
+- 📑 PPT Generation
+- 📊 Mind Map Generation
+- 🔊 Text-to-Speech
+- 🎤 Voice Chat with PDF
+
+---
+
+## 👨‍💻 Developer
 
 **Aditya Thakur**
 
-GitHub: https://github.com/adityathakur21221816-svg
+B.Tech (AI & ML)
+
+GitHub:
+https://github.com/adityathakur21221816-svg
 
 ---
 
 ## ⭐ Support
 
-If you found this project useful, don't forget to **star the repository**.
+If you like this project, don't forget to ⭐ star this repository.
