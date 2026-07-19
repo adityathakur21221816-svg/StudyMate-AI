@@ -2,50 +2,52 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Framework-FF4B4B?logo=streamlit)
-![Groq](https://img.shields.io/badge/LLM-Groq-orange)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+![Groq](https://img.shields.io/badge/Groq-LLM-orange)
+![Status](https://img.shields.io/badge/Status-Live-success)
 
-An AI-powered study assistant that helps students summarize PDFs, generate smart notes, create quizzes, and chat with study materials using Large Language Models (LLMs).
+An AI-powered study assistant that helps students summarize PDFs, generate notes, create quizzes, and chat with uploaded documents using Large Language Models (LLMs).
 
 ---
 
 # 🌐 Live Demo
 
-🚀 https://studymate-ai-21.streamlit.app/
+### 🚀 Try the application here
+
+https://studymate-ai-21.streamlit.app/
 
 ---
 
 # 📖 About
 
-StudyMate AI is an AI-powered web application built using **Python, Streamlit, and Groq Llama 3.3 70B**. It allows students to upload PDF documents and instantly generate summaries, study notes, quizzes, and ask questions directly from the uploaded document.
+StudyMate AI is an AI-powered web application built using **Python, Streamlit, and Groq Llama 3.3 70B**.
 
-The goal of this project is to simplify learning and help students study faster and more effectively.
+Students can upload PDF documents and instantly:
+
+- 📚 Generate AI Summaries
+- 📝 Create Smart Notes
+- ❓ Generate MCQ Quizzes
+- 💬 Chat with the uploaded PDF
+- 📥 Download content as TXT, PDF and DOCX
+
+The aim of this project is to make studying faster, smarter, and more interactive.
 
 ---
 
 # ✨ Features
 
-✅ Upload PDF Documents
-
-✅ AI Generated Summary
-
-✅ Smart Study Notes
-
-✅ Multiple Choice Quiz Generator
-
-✅ Chat with Uploaded PDF
-
-✅ Download Summary as TXT
-
-✅ Download Summary as PDF
-
-✅ Download Summary as DOCX
-
-✅ Clean & Responsive Streamlit UI
+- 📄 Upload PDF Documents
+- 📚 AI Summary Generator
+- 📝 Smart Study Notes
+- ❓ AI Quiz Generator
+- 💬 Chat with PDF
+- 📥 Download Summary as TXT
+- 📘 Download Summary as PDF
+- 📝 Download Summary as DOCX
+- ⚡ Fast & Responsive UI
 
 ---
 
-# 🛠 Tech Stack
+# 🛠️ Tech Stack
 
 - Python
 - Streamlit
@@ -68,11 +70,12 @@ StudyMate-AI
 ├── file_service.py
 ├── requirements.txt
 ├── README.md
-├── screenshots
-│   ├── home.png
-│   ├── summary.png
-│   └── chat.png
-└── .gitignore
+├── .gitignore
+└── Screen Shots
+    ├── Home.png
+    ├── Upload PDF.png
+    ├── Summary.png
+    └── Chat.png
 ```
 
 ---
@@ -81,23 +84,29 @@ StudyMate-AI
 
 ## 🏠 Home
 
-![Home](screenshots/home.png)
+![Home](Screen%20Shots/Home.png)
+
+---
+
+## 📄 Upload PDF
+
+![Upload PDF](Screen%20Shots/Upload%20PDF.png)
 
 ---
 
 ## 📚 AI Summary
 
-![Summary](screenshots/summary.png)
+![Summary](Screen%20Shots/Summary.png)
 
 ---
 
 ## 💬 AI Chat
 
-![Chat](screenshots/chat.png)
+![Chat](Screen%20Shots/Chat.png)
 
 ---
 
-# ⚙ Installation
+# ⚙️ Installation
 
 ## Clone Repository
 
@@ -105,7 +114,7 @@ StudyMate-AI
 git clone https://github.com/adityathakur21221816-svg/StudyMate-AI.git
 ```
 
-## Open Project
+## Go to Project Folder
 
 ```bash
 cd StudyMate-AI
@@ -117,13 +126,13 @@ cd StudyMate-AI
 pip install -r requirements.txt
 ```
 
-## Create .env
+## Create a .env file
 
 ```env
 GROQ_API_KEY=your_groq_api_key
 ```
 
-## Run Application
+## Run the App
 
 ```bash
 streamlit run app.py
@@ -134,34 +143,34 @@ streamlit run app.py
 # 🚀 How to Use
 
 1. Upload a PDF document.
-2. Generate AI Summary.
+2. Generate an AI Summary.
 3. Generate Smart Notes.
 4. Generate Quiz Questions.
-5. Chat with your PDF.
-6. Download generated content.
+5. Chat with the uploaded PDF.
+6. Download the generated content.
 
 ---
 
-# 📌 Future Improvements
+# 🔮 Future Improvements
 
-- User Authentication
+- Login & Signup
 - Multiple PDF Support
 - Flashcards
 - Chat History
 - Dark Mode
+- OCR Support
 - AI Memory
 - RAG Integration
 - Vector Database (FAISS / ChromaDB)
-- OCR Support
-- Multi Language Support
+- Multi-language Support
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome!
+Contributions are welcome.
 
-If you'd like to improve this project, feel free to fork the repository and submit a Pull Request.
+Feel free to fork this repository and submit a Pull Request.
 
 ---
 
@@ -169,14 +178,18 @@ If you'd like to improve this project, feel free to fork the repository and subm
 
 ## Aditya Thakur
 
-🔗 GitHub
+GitHub
 
 https://github.com/adityathakur21221816-svg
+
+Live Demo
+
+https://studymate-ai-21.streamlit.app/
 
 ---
 
 # ⭐ Support
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
 
-It motivates me to build more AI-powered projects.
+Your support motivates me to build more AI-powered projects.
